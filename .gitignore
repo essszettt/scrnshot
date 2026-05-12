@@ -2,6 +2,7 @@ build/*.o
 build/*.lis
 build/*.map
 build/*.sym
+build/scrnshot
 doc/L??/*
 src/*.lis
 src/*.sym
