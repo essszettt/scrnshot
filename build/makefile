@@ -86,7 +86,7 @@ endif
 endif
 
 libzxn:
-	$(MAKE) -C $(LIB_DIR)/libzxn/build BUILD=$(BUILD)
+	@$(MAKE) -C $(LIB_DIR)/libzxn/build BUILD=$(BUILD) --no-print-directory
 
 $(BLD_DIR)/%.o: $(SRC_DIR)/%.c
 	$(CC) +$(TARGET) $(CFLAGS) -c $< -o $@
@@ -104,4 +104,4 @@ clean:
 	@$(RM) $(wildcard $(BLD_DIR)/*.sym)
 	@$(RM) $(wildcard $(SRC_DIR)/*.lis)
 	@$(RM) $(wildcard $(SRC_DIR)/*.sym)
-	@$(MAKE) -C $(LIB_DIR)/libzxn/build clean
+	@$(MAKE) -C $(LIB_DIR)/libzxn/build clean --no-print-directory

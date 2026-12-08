@@ -20,5 +20,6 @@
     ],
     "C_Cpp.default.defines": [
         "__ZXNEXT"
-    ]
+    ],
+    "makefile.makefilePath": "${workspaceFolder:MAIN}/build/makefile"
 }
